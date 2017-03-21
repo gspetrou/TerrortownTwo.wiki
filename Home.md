@@ -1,7 +1,21 @@
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
+**Developers:** Look at the toolbar to the right. It contains links to all the hooks and functions you'll need.
+
+**Server Owners:** Gamemode install instructions are listed below.
+
+**Players:** Simply join any server running this gamemode and enjoy!
+
 # About this project
-This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/). Use the toolbar on the right to look through the gamemode's API.
+This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/).
+
+## Installation
+1. Download the gamemode with [this](https://github.com/gspetrou/TerrortownTwo/archive/master.zip)
+ link.
+2. Place the terrortwo folder into garrysmod/gamemodes/
+3. Set your server's default gamemode to terrortwo.
+4. Change the map or restart the server.
+5. Enjoy.
 
 ## Making a Pull Request
 Looking through the code for this gamemode you'll see that it follows a format. When creating a pull request keep the following in mind:
