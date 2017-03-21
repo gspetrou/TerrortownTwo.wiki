@@ -1,7 +1,7 @@
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
 # About this project
-This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/).
+This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/). Use the toolbar on the right to look through the gamemode's API.
 
 ## Making a Pull Request
 Looking through the code for this gamemode you'll see that it follows a format. When creating a pull request keep the following in mind:
