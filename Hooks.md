@@ -1,4 +1,15 @@
-With the exception of [default Garry's Mod hooks](http://wiki.garrysmod.com/page/Category:GM_Hooks), every hook's name is in the format of TTT.ModuleName.HookName. Below is a list of all non-default hooks sorted by module.
+# Hooks
+## Overview
+With the exception of [default Garry's Mod hooks](http://wiki.garrysmod.com/page/Category:GM_Hooks), every hook's name is in the format of TTT.ModuleName.HookName. Below is a list of all non-default hooks sorted by module. 
+
+### Index
+* Language - Handles language translations
+* Map - Handles map entities and player spawning
+* Player - Handles player models, movement, spectating, and more
+* Roles - Handles the roles given to players
+* Rounds - The round system
+* Scoreboard - All scoreboard related things
+
 [test](#player-oriented-settings)
 
 ***
