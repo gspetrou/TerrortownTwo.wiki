@@ -1,4 +1,4 @@
-With the exception of [engine-called hooks](http://wiki.garrysmod.com/page/Category:GM_Hooks), every hook's name is in the format of TTT.ModuleName.HookName. Below is a list of all non-engine hooks sorted by module.
+With the exception of [default Garry's Mod hooks](http://wiki.garrysmod.com/page/Category:GM_Hooks), every hook's name is in the format of TTT.ModuleName.HookName. Below is a list of all non-engine hooks sorted by module.
 
 
 ***
