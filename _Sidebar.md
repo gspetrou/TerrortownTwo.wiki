@@ -1,6 +1,6 @@
 [Home](https://github.com/gspetrou/TerrortownTwo/wiki)
 ### Modules
-* Language
+* [Language](https://github.com/gspetrou/TerrortownTwo/wiki/Language-Module)
 * Map
 * Player
 * Roles
