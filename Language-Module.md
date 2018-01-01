@@ -9,6 +9,10 @@ This module handles all text localizations used in the gamemode.
 When creating your own language file simply format it as so:
 >L.phrase = "Translated text"
 
+**Adding phrases to a language:**
+* Use TTT.Languages.AddPhrase in the TTT.PostLibraryLoaded hook. Can be used to override existing phrases.
+>TTT.Languages.AddPhrase("insult", "english", "You smell, why don't you take a shower nerd.")
+
 ## Functions
 **TTT.Languages.GetServerDefaultLanguage** - _Shared_
 * Returns: String of current server default language.
