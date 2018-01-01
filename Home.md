@@ -1,6 +1,6 @@
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
-**Developers:** Look at the toolbar to the right. It contains links to all the hooks and functions you'll need.
+**Developers:** Look at the toolbar to the right. It contains links to all the hooks, functions, and commands you'll need. Only functions you should interface with are documented here. If you'd like to see the documentation for every single function simply search for it's declaration and the documentation for it will be immediately above.
 
 **Server Owners:** Gamemode install instructions are listed below.
 
