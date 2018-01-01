@@ -1,9 +1,9 @@
 With the exception of [default Garry's Mod hooks](http://wiki.garrysmod.com/page/Category:GM_Hooks), every hook's name is in the format of TTT.ModuleName.HookName. Below is a list of all non-default hooks sorted by module.
-
+[test](#Player-Oriented-Settings)
 
 ***
 
-### Player Oriented Settings
+### (#Player-Oriented-Settings)
 
 ***
 
