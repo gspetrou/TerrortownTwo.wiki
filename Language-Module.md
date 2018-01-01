@@ -1,5 +1,13 @@
 # About this module
-This module handles all text localizations used in the gamemode. Any files in addons/whatever/tttlanguages/ will be loaded as a new language. The file name will behave as the language ID so keep it simple. You can override built in TTT languages by making your new language have the same file name.
+This module handles all text localizations used in the gamemode.
+
+**Adding/Overwriting a Language:**
+* Any files in addons/whatever/lua/tttlanguages/ will be loaded as a new language.
+* The file name will behave as the language ID so keep it simple.
+* You can override built in TTT languages by making your new language have the same file name as the existing one you want to overwrite.
+
+When creating your own language file simply format it as so:
+>L.phrase = "Translated text"
 
 ## Functions
 **TTT.Languages.GetServerDefaultLanguage** - _Shared_
