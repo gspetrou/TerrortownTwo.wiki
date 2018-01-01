@@ -1,10 +1,10 @@
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
-**Developers:** Look at the toolbar to the right. It contains links to all the hooks, functions, and commands you'll need. Only functions you should interface with are documented here. If you'd like to see the documentation for every single function simply search for it's declaration and the documentation for it will be immediately above.
+**Players:** Simply join any server running this gamemode and enjoy!
 
 **Server Owners:** Gamemode install instructions are listed below.
 
-**Players:** Simply join any server running this gamemode and enjoy!
+**Developers:** Look at the toolbar to the right. It contains links to all the hooks, functions, and commands you'll need. Only functions you should interface with are documented here. If you'd like to see the documentation for every single function simply search for it's declaration and the documentation for it will be immediately above.
 
 # About this project
 This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/).
