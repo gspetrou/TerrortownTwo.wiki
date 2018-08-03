@@ -1,3 +1,4 @@
+
 ## About this module
 This module handles the drawing of every VGUI element except the scoreboard.
 
@@ -15,13 +16,11 @@ This module handles the drawing of every VGUI element except the scoreboard.
 
 - **Desc:** Adds or overrides an existing HUD element.
 - **Arg One:** String, unique ID for the element.
-
 - **Arg Two:** Function, 2D drawing code.
- - **Arg One:** Player, the local player.
- - **Arg Two:** Number, screen width.
- - **Arg Three:** Number, screen height.
- - **Arg Four:** Boolean, is the player alive at the moment.
- 
+	 -  **Arg One:** Player, the local player.
+	 - **Arg Two:** Number, screen width.
+	 - **Arg Three:** Number, screen height.
+	 - **Arg Four:** Boolean, is the player alive at the moment.
 - **Arg Three:** Function, determines when the HUD element should be drawn.
- - **Arg One:** Player, the local player.
- - **Arg Two:** Boolean, is the player alive at the moment.
+	 - **Arg One:** Player, the local player.
+	 - **Arg Two:** Boolean, is the player alive at the moment.
