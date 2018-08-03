@@ -12,8 +12,11 @@ This module handles the drawing of every VGUI element except the scoreboard.
 
 ## Functions
 **TTT.VGUI.AddElement** - _Client_
+
 **Desc:** Adds or overrides an existing HUD element.
+
 **Arg One:** String, unique ID for the element.
+
 **Arg Two:** Function, 2D drawing code.
  - **Arg One:** Player, the local player.
  - **Arg Two:** Number, screen width.
