@@ -1,22 +1,26 @@
-## About this module
+# About this module
 This module handles the rounds system in the game mode.
 
-**Enumerations:**
+## Enumerations:
+
 **Round States**
-ROUND_WAITING = 0
-ROUND_PREP = 1
-ROUND_ACTIVE = 2
-ROUND_POST = 3
+
+* ROUND_WAITING = 0
+* ROUND_PREP = 1
+* ROUND_ACTIVE = 2
+* ROUND_POST = 3
 
 **Win States**
-WIN_NONE = 0
-WIN_TIME = 1
-WIN_INNOCENT = 2
-WIN_TRAITOR = 3
 
-**Console Variables:**
+* WIN_NONE = 0
+* WIN_TIME = 1
+* WIN_INNOCENT = 2
+* WIN_TRAITOR = 3
+
+## Console Variables:
+
 |ConVar|Default Value|Flags/Realm|Description|
-|-|-|-|-|
+|---|---|---|---|
 |_ttt_roundtime_seconds_|600|Replicated, Archived|How long does the round last in seconds.|
 |_ttt_rounds_per_map_|7|Replicated, Archived|How many rounds per map|
 |_ttt_dev_preventwin_|0|Server|Should we allow rounds to end.|
@@ -25,7 +29,8 @@ WIN_TRAITOR = 3
 |_ttt_prep_time_initial_|60|Server, Archived|How much prep time is there for the first round in seconds.|
 |_ttt_prep_time_|30|Server, Archived|How much prep time is there in seconds for any round but the first.|
 
-**Hooks:**
+## Hooks:
+
 **TTT.Rounds.Initialize** - _Shared_
  - **Desc:** Called when the rounds system is being initialized.
 
