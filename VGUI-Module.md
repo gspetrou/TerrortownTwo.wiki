@@ -24,3 +24,4 @@ This module handles the drawing of every VGUI element except the scoreboard.
 - **Arg Three:** Function, determines when the HUD element should be drawn.
 	 - **Arg One:** Player, the local player.
 	 - **Arg Two:** Boolean, is the player alive at the moment.
+	 - **Returns:** Boolean, should the HUD draw.
