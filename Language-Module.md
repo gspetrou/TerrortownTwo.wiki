@@ -4,7 +4,7 @@ This module handles all text localizations used in the gamemode.
 
 **Adding a Language:**
 
- - Place the file in `garrysmod/addons/[AddonName]/lua/tttlanguages/`
+ - Place the file in `garrysmod/addons/[AddonName]/lua/ttt/languages/`
  - Name the file with only letters and no spaces, numbers, etc. The file name is used as the unique language identifier so this must be kept simple.
  - To add a phrase and a translation simply do the following: `L.myphrase = "text"`
 	 - **Note:** Put a %s wherever you will be substituting in for text like so:
