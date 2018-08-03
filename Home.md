@@ -1,10 +1,11 @@
+
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
 **Players:** Simply join any server running this gamemode and enjoy!
 
 **Server Owners:** Gamemode install instructions are listed below.
 
-**Developers:** Look at the toolbar to the right. It contains links to all the hooks, functions, and commands you'll need. Only functions you should interface with are documented here. If you'd like to see the documentation for every single function simply search for it's declaration and the documentation for it will be immediately above.
+**Developers:** Look at the toolbar to the right. It contains links to all the hooks, functions, and commands you'll need. Only functions you should interface with are documented here. If you'd like to see the documentation for every single function simply search for it's declaration and the documentation for it will be immediately above. Do note however that if the function is not documented here then it should be treated as an internal function.
 
 # About this project
 This is a project primarily coded and maintained by me, George '[Stalker](http://steamcommunity.com/id/your-stalker/)' Petrou. The goal of it is to have a clean, modular, and optimized remake of Stefan Van Der Meer's (Bad King Urgrain's) popular gamemode [Trouble in Terrorist Town](http://ttt.badking.net/).
@@ -18,7 +19,7 @@ This is a project primarily coded and maintained by me, George '[Stalker](http:/
 5. Enjoy.
 
 ## Making a Pull Request
-Looking through the code for this gamemode you'll see that it follows a format. When creating a pull request keep the following in mind:
+Looking through the code for this gamemode you'll see that it follows a format. When creating a pull request keep in mind the following:
 * Avoid glua specific operators such as //, &&, ||, and !=.
 * Use tabs for indentation.
 * A function in one module should never call a function from another. Instead call a hook in the first function, then in a file such as shared.lua, init.lua, or cl_init.lua hook onto it and call the other function.
@@ -33,7 +34,7 @@ Looking through the code for this gamemode you'll see that it follows a format. 
 ```
 
 ## License
-At the time of writing this I have not set any specific license for the codebase yet but it is pretty much this:
+At the time of writing this I have not yet set any specific license for the codebase but it is pretty much this:
 * You cannot sell this gamemode.
 * You cannot modify this gamemode and then sell it.
 * You cannot call this gamemode your own.
