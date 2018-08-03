@@ -6,5 +6,5 @@
 * Roles
 * Rounds
 * Scoreboard
-* VGUI
+* [VGUI](https://github.com/gspetrou/TerrortownTwo/wiki/VGUI-Module)
 * Weapons
