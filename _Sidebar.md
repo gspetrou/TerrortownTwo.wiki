@@ -4,7 +4,7 @@
 * Map
 * Player
 * Roles
-* Rounds
+* [Rounds](https://github.com/gspetrou/TerrortownTwo/wiki/Rounds-Module)
 * Scoreboard
 * [VGUI](https://github.com/gspetrou/TerrortownTwo/wiki/VGUI-Module)
 * Weapons
