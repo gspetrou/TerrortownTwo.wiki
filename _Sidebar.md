@@ -7,4 +7,4 @@
 * [Rounds](https://github.com/gspetrou/TerrortownTwo/wiki/Rounds-Module)
 * Scoreboard
 * [VGUI](https://github.com/gspetrou/TerrortownTwo/wiki/VGUI-Module)
-* Weapons
+* [Weapons](https://github.com/gspetrou/TerrortownTwo/wiki/Weapons-Module)
