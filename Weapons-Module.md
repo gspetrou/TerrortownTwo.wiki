@@ -95,3 +95,88 @@ TODO: Add should redirect hooks here
 - **Desc:** Should the server use weapon import scripts for this map.
 - **Arg One:** String, map name of the current map.
 - **Returns:** Boolean, false to disable import scripts.
+
+## Functions
+
+**TTT.Weapons.RedirectEntities** - _Shared_
+ - **Desc:** Redirects all entities on the map to their specified counterparts.
+
+**TTT.Weapons.RedirectWeapons** - _Shared_
+ - **Desc:** Redirects all weapons on the map to their specified counterparts.
+
+**TTT.Weapons.RedirectMapEntities** - _Shared_
+ - **Desc:** Redirects all entities and weapons on the map.
+
+**TTT.Weapons.HasWeaponInSlot** - _Shared_
+ - **Desc:** Sees if the player has a weapon in the given slot.
+ - **Arg One:** Player, who were checking weapons for.
+ - **Arg Two:** WEAPON_ enum, slot we are checking for.
+ - **Returns:** Boolean, do they have a weapon in that slot.
+
+**TTT.Weapons.HasWeaponAmmoForType** - _Shared_
+ - **Desc:** Sees if the player has a weapon that takes a given type of ammo.
+ - **Arg One:** Player, who were checking weapons for.
+ - **Arg Two:** String, ammo type.
+ - **Returns:** Boolean, do they have a weapon that accepts the given ammo type.
+
+**TTT.Weapons.GetWeaponInSlot** - _Shared_
+ - **Desc:** Gets what weapon a player has in a given slot.
+ - **Arg One:** Player, we are checking the weapons of.
+ - **Arg Two:** WEAPON_ enum, slot we are looking for.
+ - **Returns:** Weapon or Boolean. Weapon if a weapon was found in the slot, false if not.
+
+**TTT.Weapons.GetMapSpawnableWeapons** - _Shared_
+ - **Desc:** Gets all weapons that can spawn around the map.
+ - **Returns:** Table, list of all map spawnable weapons.
+
+**TTT.Weapons.GetMapSpawnableAmmo** - _Shared_
+ - **Desc:** Gets all ammo types that can spawn around the map.
+ - **Returns:** Table, list of all map spawnable ammo.
+
+**TTT.Weapons.GetAmmoEntityForWeapon** - _Shared_
+ - **Desc:** Gets what kind of ammo entity, not ammo type, the given weapon accepts.
+ - **Arg One:** String, weapon class.
+ - **Returns:** String or nil. String of the ammo entity class this weapon accepts, nil if it uses the "none" ammo.
+
+**TTT.Weapons.RequestDropCurrentWeapon** - _Client_
+ - **Desc:** Asks the server if we can drop our current weapon and drops it if we can.
+
+**TTT.Weapons.RequestDropCurrentAmmo** - _Client_
+ - **Desc:** Asks the server if we can drop our current weapon's ammo and drops it if we can.
+
+**TTT.Weapons.CanDropWeapon** - _Server_
+ - **Desc:** Sees if the player can drop one of their weapons.
+ - **Arg One:** Player, who wants to drop one of their weapons.
+ - **Arg Two:** Weapon, that they want to drop.
+ - **Returns:** Boolean, can they drop that weapon.
+
+**TTT.Weapons.DropWeapon** - _Server_
+ - **Desc:** Drops the player's weapon.
+ - **Arg One:** Player, who wants to drop a weapon.
+ - **Arg Two:** Weapon, that they want to drop.
+ - **Arg Three:** Boolean, are they dropping this weapon because they died.
+
+**TTT.Weapons.CanDropActiveAmmo** - _Server_
+ - **Desc:** Sees if the player can drop ammo for their active weapon.
+ - **Arg One:** Player, who wants to drop ammo.
+ - **Returns:** Boolean, can they drop ammo for their active weapon.
+
+**TTT.Weapons.DropActiveAmmo** - _Server_
+ - **Desc:** Drops ammo from the player's active weapon's clip.
+ - **Arg One:** Player, to drop ammo from.
+ - **Returns:** Entity or nil. Entity of the created ammo box, nil if one wasn't able to be made.
+
+**TTT.Weapons.GetOpennableEntityType** - _Shared_
+ - **Desc:** Gets the type of OPEN_ enum for the given opennable entity.
+ - **Arg One:** Entity, to see its crowbar open type.
+ - **Returns:** OPEN_ enum, what type of crowbar open entity is this. OPEN_NO for unopenable.
+
+**TTT.Weapons.CanOpenType** - _Shared_
+ - **Desc:** Sees if we can open the given OPEN type.
+ - **Arg One:** OPEN_ enum, to see if we can open.
+ - **Returns:** Boolean, can we open entities with this OPEN type.
+
+**TTT.Weapons.OpenEntity** - _Shared_
+ - **Desc:** Attempts to open the given entity type.
+ - **Arg One:** Entity, to try to open.
+ - **Returns:** OPEN_ enum, of that door. Will be OPEN_NO if it couldn't be opened.
