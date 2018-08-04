@@ -25,6 +25,11 @@ This module handles all text localizations used in the gamemode.
  - To retrieve a translated phrase use `TTT.Languages.GetPhrase` like so: `TTT.Languages.GetPhrase("sb_missing")`  Translates to "Missing in action" in English.
  - You can also pass varargs as the second parameter to sub in for %s like so: `TTT.Languages.GetPhrase("tbutton_help", "K")` Translates to "Press K to activate" in English.
 
+## Hooks
+**TTT.Languages.ChangedDefaultLanguage** - _Client_
+* **Desc:** Ran with the client changes their game's language.
+* **Arg One:** String, the new language they are using.
+
 ## Functions
 **TTT.Languages.GetClientLanguage** - _Client_
 * **Returns:** String of client's currently set language.
