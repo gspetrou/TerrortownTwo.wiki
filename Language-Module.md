@@ -27,8 +27,12 @@ This module handles all text localizations used in the gamemode.
 
 ## Hooks
 **TTT.Languages.ChangedDefaultLanguage** - _Client_
-* **Desc:** Ran with the client changes their game's language.
+* **Desc:** Ran when the client changes their game's language.
 * **Arg One:** String, the new language they are using.
+
+**TTT.Languages.ChangedServerLanguage** - _Server_
+* **Desc:** Ran when the server sets what it's default language is.
+* **Arg One:** String, the new language the server is defaulting to.
 
 ## Functions
 **TTT.Languages.GetClientLanguage** - _Client_
