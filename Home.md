@@ -1,4 +1,3 @@
-
 Welcome to the wiki page for Trouble in Terrorist Town Two!
 
 **Players:** Simply join any server running this gamemode and enjoy!
