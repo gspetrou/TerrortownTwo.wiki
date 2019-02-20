@@ -21,8 +21,8 @@ This is a project primarily coded and maintained by me, George '[Stalker](http:/
 Looking through the code for this gamemode you'll see that it follows a format. When creating a pull request keep in mind the following:
 * Avoid glua specific operators such as //, &&, ||, and !=.
 * Use tabs for indentation.
-* A function in one module should never call a function from another. Instead call a hook in the first function, then in a file such as shared.lua, init.lua, or cl_init.lua hook onto it and call the other function.
-* When you create a global function add the following header to it:
+* Be careful when writing a module that depends on functions and data from another module. In general try your best to make each module as independent as possible from others.
+* All global functions must be declared under the TTT namespace (table). When you create a global function add the following header to it:
 ```lua
 ---------------------------
 -- TTT.Module.FunctionName
