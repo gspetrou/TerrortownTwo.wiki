@@ -29,7 +29,9 @@ Looking through the code for this gamemode you'll see that it follows a format. 
 ---------------------------
 -- Desc:		What does this function do.
 -- Arg One:		DataType, if it has an arg what does it do.
+-- Arg Two:		(Optional=true) Boolean, an example of an argument with a default value showing that is can be omitted.
 -- Returns:		DataType, if it returns something, what is it and whats its data type.
+-- Note:		Optional note detailing special cases and what not.
 ```
 
 ## License
